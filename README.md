@@ -1,24 +1,21 @@
-<h1 align="center">KygekEasyGamemode</h1>
+# KygekEasyGamemode
 
-<p align="center">
-<a href="https://github.com/thebigcrafter/KygekEasyGamemode/blob/main/LICENSE"><img src="https://img.shields.io/github/license/thebigcrafter/KygekEasyGamemode?style=for-the-badge" alt="license" /></a>
-<a href="https://discord.gg/PykBfE2TZ9"><img src="https://img.shields.io/discord/1087729577004122112?color=7289DA&label=discord&logo=discord&style=for-the-badge" alt="discord" /></a>
-</p>
+[![Build](https://github.com/thebigcrafter/KygekEasyGamemode/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/thebigcrafter/KygekEasyGamemode/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/thebigcrafter/KygekEasyGamemode)](https://github.com/thebigcrafter/KygekEasyGamemode/releases)
+[![Downloads](https://img.shields.io/github/downloads/thebigcrafter/KygekEasyGamemode/total)](https://github.com/thebigcrafter/KygekEasyGamemode/releases)
+[![License](https://img.shields.io/github/license/thebigcrafter/KygekEasyGamemode)](LICENSE)
+[![Discord](https://img.shields.io/discord/1087729577004122112?label=Discord&color=5865F2&logo=discord)](https://discord.gg/PykBfE2TZ9)
+
+## Requirements
+
+- PHP 8.4.
+- Axolotl-PM API 5.0.0 minimum, with compatibility checked through PocketMine-MP release 5.52.0.
 
 # 📖 About
 
 A PocketMine-MP API 5 plugin for quickly changing between gamemodes. It is
 maintained by thebigcrafter and is useful for servers where operators switch
 gamemodes frequently.
-
-# Requirements
-
-- PocketMine-MP API 5.0.0 or newer.
-- PHP 8.1 or newer.
-
-Compatibility checks in this campaign use
-[Axolotl-PM](https://github.com/axolotl-pm/PocketMine-MP), a PocketMine-MP-compatible
-server distribution.
 
 # 🧩 Features
 
