@@ -24,7 +24,7 @@ gamemodes frequently.
 
 - Works in console.
 - Invalid player name detection.
-- Customizable message.
+- Customizable messages and localized gamemode names through `config.yml`.
 
 # ⬇️ Installation
 

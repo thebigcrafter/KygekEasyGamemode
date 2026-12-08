@@ -36,6 +36,12 @@ use function strtolower;
 
 class Main extends PluginBase {
 	private const PREFIX = TF::GREEN . "[KygekEasyGamemode] ";
+	private const GAMEMODE_CONFIG_KEYS = [
+		"gmds" => "survival",
+		"gmdc" => "creative",
+		"gmda" => "adventure",
+		"gmdsp" => "spectator",
+	];
 
 	protected function onEnable() : void {
 		$this->saveDefaultConfig();
@@ -106,7 +112,11 @@ class Main extends PluginBase {
 		}
 
 		$player->setGamemode($gamemode);
-		return $gamemode->getEnglishName();
+		$configKey = self::GAMEMODE_CONFIG_KEYS[$cmd];
+		$configuredName = $this->getConfig()->getNested("gamemode-names." . $configKey);
+		return is_string($configuredName) && $configuredName !== ""
+			? $configuredName
+			: $gamemode->getEnglishName();
 	}
 
 }

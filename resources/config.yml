@@ -3,3 +3,10 @@ SelfChangeGamemodeSuccessfully: §aSuccessfully changed your gamemode to {{gamem
 PlayerNotFound: §cPlayer not found
 PlayerChangeGamemodeSuccessfully: §aSuccessfully changed {{player}}'s gamemode to {{gamemode}}
 GamemodeChangedAlert: §eYour gamemode was changed to {{gamemode}} by {{player}}
+
+# Names inserted into the messages above. Translate these values for your server language.
+gamemode-names:
+  survival: Survival
+  creative: Creative
+  adventure: Adventure
+  spectator: Spectator
